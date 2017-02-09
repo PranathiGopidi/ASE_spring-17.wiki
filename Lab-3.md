@@ -30,9 +30,7 @@ Image for Knowledge search Graph:
 
 ![](https://raw.githubusercontent.com/PranathiGopidi/ASE_spring-17/master/Lab-3/Documentation/output-2.GIF)
 
-Images for Google Custom Search:
-
-![](https://raw.githubusercontent.com/PranathiGopidi/ASE_spring-17/master/Lab-3/Documentation/googlecustomsearch.GIF)
+Image for Google Custom Search:
 
 ![](https://raw.githubusercontent.com/PranathiGopidi/ASE_spring-17/master/Lab-3/Documentation/output-3.GIF)
 
