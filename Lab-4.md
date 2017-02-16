@@ -3,13 +3,13 @@
 **Login Page:**
 Here a page is being created which asks username and password. It also allows the user to register if he/she doesn’t have an account. After providing the username and password and on clicking login button the page redirects to home page.
 
-![](https://raw.githubusercontent.com/PranathiGopidi/ASE_spring-17/master/Lab-4/Documentation/loginpageandroid.GIF)
+![](https://raw.githubusercontent.com/PranathiGopidi/ASE_spring-17/master/Lab-4/Documentation/Login.jpeg)
 
 
 **Register Page:**
-Register page has the details like username, email and password which the user need to give as an input and click on register in order to register his/ her account. The page also has an option like Already has account which on clicking redirects to login page.
+Register page has the details like first name, last name, username, email and password which the user need to give as an input and click on register in order to register his/ her account. The page also has an option like Already has account which on clicking redirects to login page.
 
-![](https://raw.githubusercontent.com/PranathiGopidi/ASE_spring-17/master/Lab-4/Documentation/registerpageandroid.GIF)
+![](https://raw.githubusercontent.com/PranathiGopidi/ASE_spring-17/master/Lab-4/Documentation/Register.jpeg)
 
 
 **Home Page:**
