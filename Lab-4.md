@@ -1,4 +1,4 @@
-                                        **CREATION OF AN ANDROID APPLICATION:**
+                                     CREATION OF AN ANDROID APPLICATION
 
 **Login Page:**
 Here a page is being created which asks username and password. It also allows the user to register if he/she doesn’t have an account. After providing the username and password and on clicking login button the page redirects to home page.
@@ -20,6 +20,7 @@ Home page has camera which is developed using camera API.
 ![](https://raw.githubusercontent.com/PranathiGopidi/ASE_spring-17/master/Lab-4/Documentation/homepage2.jpeg)
 Here xml files are created to configure the android settings.
 
+**Smart Watch Emulator:**
 The app has been deployed to smart watch emulator user uses feature tag in the androidmanifest.xml file
 
 ![](https://raw.githubusercontent.com/PranathiGopidi/ASE_spring-17/master/Lab-4/Documentation/smart%20watch.jpeg)
