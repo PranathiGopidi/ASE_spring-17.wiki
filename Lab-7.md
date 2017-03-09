@@ -38,7 +38,7 @@ Wire frames are:
 
 ![](https://raw.githubusercontent.com/PranathiGopidi/ASE_spring-17/master/Lab-7/Documentation/login_wireframe.GIF)
 
-![](https://raw.githubusercontent.com/PranathiGopidi/ASE_spring-17/master/Lab-7/Documentation/register_wireframe.GIF)
+![](https://raw.githubusercontent.com/PranathiGopidi/ASE_spring-17/master/Lab-7/Documentation/registerpage_wireframe.GIF)
 
 ![](https://raw.githubusercontent.com/PranathiGopidi/ASE_spring-17/master/Lab-7/Documentation/Homewireframe.GIF)
 
