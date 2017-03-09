@@ -28,4 +28,4 @@ Wire frames are:
 
 ![](https://raw.githubusercontent.com/PranathiGopidi/ASE_spring-17/master/Lab-7/Documentation/Homewireframe.GIF)
 
-![](https://raw.githubusercontent.com/PranathiGopidi/ASE_spring-17/master/Lab-7/Documentation/unittesting.GIF)
+![](https://raw.githubusercontent.com/PranathiGopidi/ASE_spring-17/master/Lab-7/Documentation/unit_testing.GIF)
