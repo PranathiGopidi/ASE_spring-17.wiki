@@ -1,4 +1,4 @@
-                                                  LAB ASSIGNMENT-10
+                                           LAB ASSIGNMENT-10
 
 Question:
 
@@ -66,6 +66,12 @@ Updated User details after deleting the first row:
 Screenshot of database after deleting the details in the first row:
 
 ![](https://raw.githubusercontent.com/PranathiGopidi/ASE_spring-17/master/Lab-10/Documentation/dbdelete.GIF)
+
+The application has been deployed into AWS:
+
+![](https://raw.githubusercontent.com/PranathiGopidi/ASE_spring-17/master/Lab-10/Documentation/AWS.GIF)
+
+URL: http://sample-env.y3xcqupzqv.us-west-2.elasticbeanstalk.com/
 
 
 
